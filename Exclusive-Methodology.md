@@ -35,7 +35,7 @@ This sounds simple — it's not. Building stable composite indices that work acr
 
 ---
 
-### 📊 Low Price Index (低价指数)
+### 📊 Low Price Index
 
 **What it is**: A multi-dimensional composite score for evaluating low-price marketplace opportunities on Amazon Haul. Assesses 12 dimensions across demand, competition, costs (capital/logistics/operations/after-sales), and margin potential — compressed into a single "Low Price Market Index" score.
 

@@ -16,7 +16,7 @@ US, GB, DE, FR, IT, ES, JP, CA, MX, AU, IN, AE, SA, BR
 
 ### 2. Product Discovery
 - `product_search` — multi-dimension filtering (price, sales, ratings, date range)
-- `potential_product` — ⭐ [Hidden Profit Index](Exclusive-Methodology) (独家), all-category cross-ranking. Sorftime's proprietary recommendation engine — surfaces products with high hidden profit potential that traditional filtering misses
+- `potential_product` — ⭐ [Hidden Profit Index](Exclusive-Methodology), all-category cross-ranking. Sorftime's proprietary recommendation engine — surfaces products with high hidden profit potential that traditional filtering misses
 - `similar_product_feature` — common traits across bestsellers
 
 ### 3. Competitor Deep-Dive
