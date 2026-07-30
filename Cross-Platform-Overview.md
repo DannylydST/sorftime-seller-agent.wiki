@@ -2,6 +2,8 @@
 
 Sorftime covers 6 platforms. The real power is comparing them side by side.
 
+> 💡 See it in action: [Use Case #4 — Walmart vs Amazon Arbitrage](Use-Cases#4-cross-platform--walmart-vs-amazon-arbitrage)
+
 ## Platform Selection
 
 | Your Strength | Best First Platform |

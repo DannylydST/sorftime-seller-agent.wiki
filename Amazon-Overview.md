@@ -5,6 +5,8 @@
 ## Sites
 US, GB, DE, FR, IT, ES, JP, CA, MX, AU, IN, AE, SA, BR
 
+> 💡 See it in action: [Use Case #1 — Blue Ocean Product Discovery](Use-Cases#1-amazon-fba--blue-ocean-product-discovery)
+
 ## Core Workflow
 
 ### 1. Category Assessment

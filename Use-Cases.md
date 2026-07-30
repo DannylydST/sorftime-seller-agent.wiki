@@ -6,6 +6,8 @@ Real seller scenarios with exact commands and verified outputs. Every data point
 
 ## 1. Amazon FBA — Blue Ocean Product Discovery
 
+> 📊 Platform: [Amazon Overview](Amazon-Overview)
+
 **Seller**: Beginner, $5K budget, wants to sell kitchen products on Amazon US.
 
 **Command**:
@@ -22,6 +24,8 @@ Find blue ocean products in kitchen storage on Amazon US for a beginner seller w
 ---
 
 ## 2. Shopee — Cross-Border Market Entry Decision
+
+> 📊 Platform: [Shopee Overview](Shopee-Overview) · [Cross-Border Guide](Shopee-Cross-Border-Feasibility)
 
 **Seller**: Cross-border seller evaluating Shopee Malaysia phone case market.
 
@@ -46,6 +50,8 @@ Verified: Listed1Month ratio dropped from 2.05% to 0.0% — **new product window
 ---
 
 ## 3. 1688 → Amazon/Shopee — Factory Sourcing Pipeline
+
+> 📊 Platform: [1688 Sourcing](1688-Sourcing) · [Shopee Overview](Shopee-Overview)
 
 **Seller**: Has identified a winning product on Shopee, wants to find the supplier on 1688.
 
@@ -80,6 +86,8 @@ Shopee retail RM13.90 (≈¥21) vs 1688 wholesale ¥0.12-5 → **60-99% margin p
 
 ## 4. Cross-Platform — Walmart vs Amazon Arbitrage
 
+> 📊 Platform: [Cross-Platform Overview](Cross-Platform-Overview)
+
 **Seller**: Amazon seller looking to expand to Walmart with existing products.
 
 **Command**:
@@ -98,6 +106,8 @@ Compare yoga mat prices, seller count, and top brands between Amazon US and Walm
 
 ## 5. Competitor Monitoring — Automated Price & Rank Tracking
 
+> 📊 Platform: [Shopee Overview](Shopee-Overview) · [Loop Engineering](Loop-Engineering)
+
 **Seller**: Wants to monitor UGREEN's flagship product on Shopee MY daily.
 
 **Command**:
@@ -115,6 +125,8 @@ Track Shopee MY 44411123270 daily sales & price for the last 6 months — alert 
 ---
 
 ## 6. Keyword Strategy — Building a Keyword Library
+
+> 📊 Platform: [Shopee Overview](Shopee-Overview)
 
 **Seller**: Building Shopee MY keyword library for phone accessories category.
 
@@ -138,6 +150,8 @@ Tool: `shopee_favorite_keyword(keyword, dict, site)`
 ---
 
 ## 7. Store Intelligence — Competitor Business Model Analysis
+
+> 📊 Platform: [Shopee Overview](Shopee-Overview)
 
 **Seller**: Analyzing UGREEN's Shopee MY store to understand their strategy.
 
@@ -163,6 +177,8 @@ SnapNest.my: 7 products in Top500, 3,992 monthly sales. **18x difference in scal
 
 ## 8. Shopee Cohort Analysis — When to Enter a Market
 
+> 📊 Platform: [Shopee Overview](Shopee-Overview) · [Cross-Border Guide](Shopee-Cross-Border-Feasibility)
+
 **Seller**: Evaluating if now is the right time to enter Shopee MY phone case market.
 
 **Commands**:
@@ -181,6 +197,8 @@ Check Shopee MY 100490 Top3/Top10 seller & product concentration trend
 ---
 
 ## Loop Setup Quick Reference
+
+> See also: [Loop Engineering](Loop-Engineering)
 
 | Use Case | Loop Command | Frequency |
 |----------|-------------|-----------|

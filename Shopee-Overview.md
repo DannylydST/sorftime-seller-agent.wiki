@@ -9,6 +9,8 @@ Shopee covers 8 sites across Southeast Asia and Latin America. Sorftime provides
 - Cross-border vs local seller dynamics are critical to entry decisions
 - Local-language category names (Bahasa, Thai, Vietnamese) — tools handle language bridging
 
+> 💡 See it in action: [Use Case #2 — Cross-Border Entry](Use-Cases#2-shopee--cross-border-market-entry-decision) · [Use Case #6 — Keywords](Use-Cases#6-keyword-strategy--building-a-keyword-library) · [Use Case #7 — Store Intel](Use-Cases#7-store-intelligence--competitor-business-model-analysis) · [Use Case #8 — Cohorts](Use-Cases#8-shopee-cohort-analysis--when-to-enter-a-market)
+
 ## Core Workflow
 
 ### 1. Category Discovery

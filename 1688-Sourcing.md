@@ -2,6 +2,8 @@
 
 5 MCP tools for finding Chinese suppliers, comparing prices, and validating quality. 1688 (Alibaba CN) is the primary sourcing platform for cross-border e-commerce sellers.
 
+> 💡 See it in action: [Use Case #3 — Factory Sourcing Pipeline](Use-Cases#3-1688--amazonshopee--factory-sourcing-pipeline)
+
 ## Toolchain
 
 | Tool | What It Does |
