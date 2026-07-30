@@ -30,6 +30,8 @@
 | Bridge | `sorftime_bridge.py` — connects MCP protocol to Sorftime HTTP API |
 | Methodology Card | A proprietary analysis framework (20 cards total) |
 | Hidden Profit Index ⭐ | Sorftime-exclusive composite recommendation score. Ranks products by hidden profit potential — low entry barriers, low ad competition, healthy margins. See [Exclusive Methodology](Exclusive-Methodology) |
+| Low Price Index ⭐ | Sorftime-exclusive multi-dimensional score for evaluating low-price marketplace viability (12 dimensions: demand, competition, cost structure, margins). See [Exclusive Methodology](Exclusive-Methodology) |
+| 25 Sourcing Strategies | Sorftime's complete product sourcing playbook — 25 strategies across Market × Product × Keyword dimensions, organized by 5 sourcing philosophies. See [Sourcing Methodology](Sourcing-Methodology) |
 | Blue Ocean Finder | Identifies low-competition, high-opportunity categories using full-ranking (no hard thresholds) |
 | Cohort Analysis | Tracks product performance by listing date cohorts (Shopee exclusive) |
 | Loop | Recurring automated monitoring via Claude Code `/loop` command |

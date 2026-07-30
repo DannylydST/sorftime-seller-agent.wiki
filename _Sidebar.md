@@ -18,6 +18,7 @@
 
 ## 🧠 Methodology
 - [⭐ Exclusive Features](Exclusive-Methodology)
+- [25 Sourcing Strategies](Sourcing-Methodology)
 - [Cards Overview](Methodology-Overview)
 
 ## ⚡ Advanced

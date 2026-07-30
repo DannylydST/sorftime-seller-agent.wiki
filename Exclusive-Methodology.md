@@ -35,6 +35,18 @@ This sounds simple — it's not. Building stable composite indices that work acr
 
 ---
 
+### 📊 Low Price Index (低价指数)
+
+**What it is**: A multi-dimensional composite score for evaluating low-price marketplace opportunities on Amazon Haul. Assesses 12 dimensions across demand, competition, costs (capital/logistics/operations/after-sales), and margin potential — compressed into a single "Low Price Market Index" score.
+
+**Why it's exclusive**: Most tools treat "low price" as a simple price filter. The Low Price Index evaluates whether a low-price category is *viable as a business* — factoring in not just demand and competition, but the full cost structure (logistics, operations, returns/after-sales) that determines whether thin-margin products can actually be profitable.
+
+**Key dimensions**: Market demand · market trend · seller profile · monopoly/competition · market volatility · new product opportunity · capital cost · logistics cost · operations cost · after-sales cost · margin headroom
+
+**Where**: Multi-dimension Market Selection → Low Price Index mode
+
+---
+
 ### 🌏 Cross-Platform Price Gap Index
 
 **What it is**: Identifies products selling at significantly different prices across Amazon and Walmart — arbitrage opportunities that exist because few sellers operate on both platforms simultaneously.
@@ -73,6 +85,7 @@ See [Methodology Overview](Methodology-Overview) for the full breakdown.
 ## Related Pages
 
 - [Methodology Overview](Methodology-Overview) — All 20 cards with descriptions
+- [25 Sourcing Strategies](Sourcing-Methodology) — Complete product sourcing playbook
 - [Amazon Overview](Amazon-Overview) — Key tools including `potential_product`
 - [Use Cases](Use-Cases) — Real seller scenarios using exclusive indices
 - [Glossary](Glossary) — Terminology reference
