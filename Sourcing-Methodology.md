@@ -8,7 +8,7 @@
 
 Sorftime distills 9 years of seller data into **25 sourcing strategies**, organized by:
 
-- **3 dimensions**: Market (宏观类目) → Product (具体产品) → Keyword (搜索需求)
+- **3 dimensions**: Market → Product → Keyword
 - **5 philosophies**: Low Competition → High Demand → Emerging Trends → High Profit → Stable & Safe
 
 ### Selection Principle

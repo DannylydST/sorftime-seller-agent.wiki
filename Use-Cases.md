@@ -298,7 +298,7 @@ Analyze TEMU US phone case category — price bands, managed types, monthly sale
 - `temu_category_request` → Top products with `managed_type` field (semi-managed vs marketplace)
 - `temu_product_trend` → 7-dimension trend (sales, cumulative sales, price, reviews, rating)
 
-**Verified (live MCP, 2026-07-30)**: TEMU US phone case category — 20 products, $0-6.27 price range, 100% Semi-Managed (半托管). Top seller: 50,000 monthly sales at $1.17. The `managed_type` field confirms TEMU's model — platform controls pricing and fulfillment, sellers focus purely on supply.
+**Verified (live MCP, 2026-07-30)**: TEMU US phone case category — 20 products, $0-6.27 price range, 100% Semi-Managed. Top seller: 50,000 monthly sales at $1.17. The `managed_type` field confirms TEMU's model — platform controls pricing and fulfillment, sellers focus purely on supply.
 
 ---
 
