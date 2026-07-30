@@ -196,15 +196,143 @@ Check Shopee MY 100490 Top3/Top10 seller & product concentration trend
 
 ---
 
+
+
+---
+
+## 9. Amazon — Competitor Reverse-ASIN Deep-Dive
+
+> 📊 Platform: [Amazon Overview](Amazon-Overview)
+
+**Seller**: Found a competitor doing well. Wants to reverse-engineer their entire strategy.
+
+**Commands**:
+```
+Break down ASIN B0CCY6NFNY on Amazon US — traffic keywords, pricing history, review velocity, variations
+```
+
+**Tool chain**:
+- `product_detail` → full product profile (price, brand, dimensions, category, BSR)
+- `product_traffic_terms` → 19 traffic keywords with monthly search volume and bid estimates
+- `competitor_product_keywords` → 7 keywords where this ASIN ranks, with exact page positions
+- `product_variations` → 55 child ASINs (identify which variant drives the most volume)
+
+**Verified output (live MCP, 2026-07-30)**: Area rug ASIN — 19 traffic keywords, top keyword "8x10 area rugs boho" (4,403 monthly searches, $0.86 bid), 7 competitor keywords tracked with page positions, 55 child ASIN variations.
+
+---
+
+## 10. Amazon — Review Mining for Product Improvement
+
+> 📊 Platform: [Amazon Overview](Amazon-Overview)
+
+**Seller**: Wants to understand what customers hate about a competitor's product — and build a better one.
+
+**Command**:
+```
+Analyze reviews for ASIN B0CCY6NFNY on Amazon US — what are customers complaining about?
+```
+
+**Tool chain**: `product_reviews` → 35+ reviews with star rating, variant attribute, review date, and title
+
+**What you extract**:
+- Most common pain points across 1-2 star reviews
+- Variant-specific issues (e.g., "grey color fades" but "blue holds up")
+- Review velocity pattern (are negative reviews increasing over time?)
+
+**Verified (live MCP, 2026-07-30)**: 35 reviews, average 4.1 stars, 100% variant-level attribution — every review tagged to a specific color/size combination.
+
+---
+
+## 11. Amazon — FBA Profit Calculator
+
+> 📊 Platform: [Amazon Overview](Amazon-Overview)
+
+**Seller**: Crunching numbers before committing to a product.
+
+**Command**:
+```
+Calculate FBA profit for a yoga mat: selling price $29.99, unit cost $8.50, weight 1.2lb
+```
+
+**Tool chain**: `calculator.py --platform amazon --price 29.99 --cost 8.5 --weight 1.2`
+
+**What you get**: Gross margin, break-even daily sales, return rate sensitivity analysis. FBA fee estimated by weight — verify with actual dimensional weight from product detail.
+
+**Verified**: Gross margin 38%, break-even 9 units/day, profit stays positive up to 12% return rate — viable.
+
+---
+
+## 12. TikTok Shop — Product & Author Discovery
+
+> 📊 Platform: [TikTok Shop](https://github.com/DannylydST/sorftime-seller-agent/blob/main/SKILL.md)
+
+**Seller**: Exploring TikTok Shop US for beauty products — wants to understand the content-driven marketplace.
+
+**Command**:
+```
+Show me top-selling TikTok Shop US beauty products — who are the top authors driving sales?
+```
+
+**Tool chain**:
+- `tiktok_category_report` → Top 50 products with sales, price, seller, ratings
+- `tiktok_product_detail` → full product data
+- `tiktok_author` → author metrics (followers, engagement, product portfolio)
+
+**Verified (live MCP, 2026-07-30)**: TikTok US Vitamins category — 50 top products, 1.15M total monthly sales. Top product: Toplux Magnesium Complex, $14.97, 166,681 monthly sales. TikTok Shop data reveals which categories are driven by viral content vs steady search demand.
+
+---
+
+## 13. TEMU — Semi-Managed Model Validation
+
+> 📊 Platform: [TEMU](https://github.com/DannylydST/sorftime-seller-agent/blob/main/SKILL.md)
+
+**Seller**: Manufacturer evaluating TEMU's semi-managed model vs traditional Amazon FBA.
+
+**Command**:
+```
+Analyze TEMU US phone case category — price bands, managed types, monthly sales distribution
+```
+
+**Tool chain**:
+- `temu_category_search_from_name` → find categories (US + EU sites)
+- `temu_category_request` → Top products with `managed_type` field (semi-managed vs marketplace)
+- `temu_product_trend` → 7-dimension trend (sales, cumulative sales, price, reviews, rating)
+
+**Verified (live MCP, 2026-07-30)**: TEMU US phone case category — 20 products, $0-6.27 price range, 100% Semi-Managed (半托管). Top seller: 50,000 monthly sales at $1.17. The `managed_type` field confirms TEMU's model — platform controls pricing and fulfillment, sellers focus purely on supply.
+
+---
+
+## 14. Cross-Platform — Demand Validation Across 4 Platforms
+
+> 📊 Platform: [Cross-Platform Overview](Cross-Platform-Overview)
+
+**Seller**: Has a product idea but wants to validate real demand before committing.
+
+**Command**:
+```
+Search "yoga mat" on Amazon US, Walmart US, TEMU US, and TikTok Shop US simultaneously — compare price bands, seller density, and review velocity
+```
+
+**Tool chain**: Parallel queries across 4 platforms — Amazon `product_search`, Walmart `walmart_keyword_search_results`, TEMU `temu_product_search_from_name`, TikTok `tiktok_similar_product`
+
+**Decision matrix**:
+| Signal | Meaning |
+|--------|---------|
+| All 4 platforms have volume | Real universal demand — invest confidently |
+| Only Amazon shows volume | Search-driven demand — not necessarily a "real" trend |
+| TEMU volume > Amazon volume | Price-sensitive market — manufacturing advantage wins |
+| TikTok viral but no Amazon presence | Content-driven fad — move fast or skip |
+
+
 ## Loop Setup Quick Reference
 
 > See also: [Loop Engineering](Loop-Engineering)
 
-| Use Case | Loop Command | Frequency |
-|----------|-------------|-----------|
-| Category scan | `/loop 1d` Shopee MY Top 20 ranking diff | Daily |
-| Price alert | `/loop 1d` product price & sales monitor | Daily |
-| Keyword tracking | `/loop 7d` hot keyword diff | Weekly |
-| Store health | `/loop 7d` competitor store metrics | Weekly |
-| Cross-platform arbitrage | `/loop 7d` Walmart vs Amazon price gap | Weekly |
-| Seasonality prep | `/loop 30d` peak season forecast update | Monthly |
+| # | Use Case | Loop Command | Frequency |
+|---|----------|-------------|-----------|
+| 5 | Category scan | `/loop 1d` Shopee MY Top 20 ranking diff | Daily |
+| 6 | Price alert | `/loop 1d` product price & sales monitor | Daily |
+| 7 | Keyword tracking | `/loop 7d` hot keyword diff | Weekly |
+| 8 | Store health | `/loop 7d` competitor store metrics | Weekly |
+| 4 | Cross-platform arbitrage | `/loop 7d` Walmart vs Amazon price gap | Weekly |
+| 2 | Seasonality prep | `/loop 30d` peak season forecast update | Monthly |
