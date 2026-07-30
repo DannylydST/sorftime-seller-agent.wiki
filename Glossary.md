@@ -29,7 +29,7 @@
 | Skill | A self-contained MCP server that any AI agent can load |
 | Bridge | `sorftime_bridge.py` — connects MCP protocol to Sorftime HTTP API |
 | Methodology Card | A proprietary analysis framework (20 cards total) |
-| Hidden Profit Index | `potential_product` — ranks products by profit potential across categories |
-| Blue Ocean Finder | Identifies low-competition, high-opportunity categories |
+| Hidden Profit Index ⭐ | Sorftime-exclusive composite recommendation score. Ranks products by hidden profit potential — low entry barriers, low ad competition, healthy margins. See [Exclusive Methodology](Exclusive-Methodology) |
+| Blue Ocean Finder | Identifies low-competition, high-opportunity categories using full-ranking (no hard thresholds) |
 | Cohort Analysis | Tracks product performance by listing date cohorts (Shopee exclusive) |
 | Loop | Recurring automated monitoring via Claude Code `/loop` command |

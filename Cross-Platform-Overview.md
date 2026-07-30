@@ -18,8 +18,8 @@ Sorftime covers 6 platforms. The real power is comparing them side by side.
 ### 1. Demand Validation
 Search the same product across 4 platforms. If it sells on all four → real demand. If only on one → platform-specific anomaly.
 
-### 2. Price Arbitrage
-Products priced 30%+ higher on Walmart than Amazon with fewer Walmart sellers = low-competition entry.
+### 2. Price Arbitrage ⭐
+Products priced 30%+ higher on Walmart than Amazon with fewer Walmart sellers = low-competition entry. Uses Sorftime's exclusive [Cross-Platform Price Gap Index](Exclusive-Methodology#-cross-platform-price-gap-index) — possible because we're one of the few platforms with deep data on both marketplaces.
 
 ### 3. 1688 → Retail Arbitrage
 Find a product on 1688 → check retail prices on Amazon / Shopee / Walmart → calculate margin.

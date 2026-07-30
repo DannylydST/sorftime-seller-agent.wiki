@@ -2,6 +2,8 @@
 
 Sorftime includes 20 proprietary analysis frameworks. Each card defines a weighted index that full-ranks opportunities — no hard thresholds, no hidden products.
 
+> ⭐ **See [Exclusive Methodology](Exclusive-Methodology)** for a dedicated breakdown of Sorftime's proprietary algorithms — Hidden Profit Index, Cross-Platform Price Gap, and the full-ranking philosophy.
+
 ## Core Principle
 
 Traditional tools use hard filters: `minPrice ≥ $10 AND maxRating ≤ 4.2`. A 4.3-star product disappears. A $9.99 product is invisible.

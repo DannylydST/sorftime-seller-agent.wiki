@@ -4,6 +4,7 @@ AI-powered marketplace intelligence for Amazon, Walmart, TikTok Shop, Shopee, TE
 
 ## Quick Links
 
+- [⭐ Exclusive Features](Exclusive-Methodology) — Hidden Profit Index and other proprietary algorithms
 - [Typical Use Cases](Use-Cases) — 8 real seller scenarios with verified data
 
 - [Getting Started](https://github.com/DannylydST/sorftime-seller-agent#quick-start)

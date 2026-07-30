@@ -17,6 +17,7 @@
 - [Shopee Cross-Border](Shopee-Cross-Border-Feasibility)
 
 ## 🧠 Methodology
+- [⭐ Exclusive Features](Exclusive-Methodology)
 - [Cards Overview](Methodology-Overview)
 
 ## ⚡ Advanced
