@@ -4,6 +4,8 @@ AI-powered marketplace intelligence for Amazon, Walmart, TikTok Shop, Shopee, TE
 
 ## Quick Links
 
+- [Typical Use Cases](Use-Cases) — 8 real seller scenarios with verified data
+
 - [Getting Started](https://github.com/DannylydST/sorftime-seller-agent#quick-start)
 - [Full Skill Reference](https://github.com/DannylydST/sorftime-seller-agent/blob/main/SKILL.md)
 - [Changelog](https://github.com/DannylydST/sorftime-seller-agent/blob/main/CHANGELOG.md)
