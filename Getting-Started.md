@@ -23,7 +23,7 @@ Pick your platform and ask your AI agent:
 
 **Amazon**: "Find blue ocean products in yoga mats on Amazon US for a beginner seller"
 
-**Shopee**: "帮我在 Shopee MY 找手机壳相关类目"
+**Shopee**: "Find phone case categories on Shopee Malaysia"
 
 **Cross-platform**: "Compare yoga mat prices between Amazon US and Walmart US"
 
@@ -31,5 +31,5 @@ Pick your platform and ask your AI agent:
 
 - [Shopee Overview](Shopee-Overview) — Southeast Asia's biggest marketplace
 - [Amazon Overview](Amazon-Overview) — Full FBA toolchain
-- [Command Templates](https://github.com/DannylydST/sorftime-seller-agent) — See SKILL.md for 30+ ready commands
+- [Typical Use Cases](Use-Cases) — 8 real seller scenarios
 - [Troubleshooting](Troubleshooting) — Common issues and fixes

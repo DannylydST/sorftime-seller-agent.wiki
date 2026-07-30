@@ -23,23 +23,23 @@ Find blue ocean products in kitchen storage on Amazon US for a beginner seller w
 
 ## 2. Shopee — Cross-Border Market Entry Decision
 
-**Seller**: Chinese cross-border seller evaluating Shopee Malaysia phone case market.
+**Seller**: Cross-border seller evaluating Shopee Malaysia phone case market.
 
 **Command**:
 ```
-对比 Shopee MY 100490 手机壳类目的本土店和跨境店供给密度，判断跨境卖家能不能进
+Compare local vs cross-border seller density for Shopee MY category 100490 — is cross-border viable?
 ```
 
 **Tool chain**: `shopee_product_search` → `shop_location: 1` vs `shop_location: 2` → compare `page_count`
 
 **Verified output (2026-07-30)**:
-- 本土店: 16 pages (320 products)
-- 跨境店: 7 pages (140 products)
+- Local sellers: 16 pages (320 products)
+- Cross-border sellers: 7 pages (140 products)
 - Ratio: 44% — **cross-border is viable**, not locked by local sellers
 
 **Follow-up**: Check cohort analysis to see if new products survive:
 ```
-Shopee MY 100490 的 Listed1MonthSalesVolumeRatio 趋势 — 新品还有没有机会
+Check Shopee MY 100490 Listed1MonthSalesVolumeRatio trend — is the new product window still open?
 ```
 Verified: Listed1Month ratio dropped from 2.05% to 0.0% — **new product window is closing**. Enter now or don't enter.
 
@@ -51,25 +51,25 @@ Verified: Listed1Month ratio dropped from 2.05% to 0.0% — **new product window
 
 **Step 1 — Find the product on Shopee**:
 ```
-Shopee MY 100490 Top 20 — 哪些爆款在卖
+Show me Shopee MY 100490 Top 20 — what are the bestsellers?
 ```
 Verified: UGREEN iPhone Case RM13.90, 3,477 monthly sales.
 
 **Step 2 — Search 1688 for similar products**:
 ```
-帮我在1688上搜 "iphone case clear" 的货源，按价格和销量排序
+Search 1688 for "iphone case clear" — sort by price and sales volume
 ```
 Verified: 100 results, ¥0-18 price range.
 
 **Step 3 — Filter for quality suppliers**:
 ```
-1688 上搜 phone case，筛选实力商家、复购率>30%、服务评分>4.5、近30天销量>50
+Search 1688 for phone case — filter: Verified Merchant, repurchase rate >30%, service rating >4.5, 30-day sales >50
 ```
 Tool: `ali1688_product_search` with `supplier_type: 1`, `repurchase_rate_min: 0.3`, `service_score_min: 4.5`.
 
 **Step 4 — Check SKU detail**:
 ```
-查这个 1688 产品的 SKU 变体——价格、库存、重量、尺寸
+Get SKU breakdown for this 1688 product — price, stock, weight, dimensions per variant
 ```
 Verified: 83 SKU variants with exact stock (>977K units), weight (0.02kg), dimensions per variant.
 
@@ -84,14 +84,14 @@ Shopee retail RM13.90 (≈¥21) vs 1688 wholesale ¥0.12-5 → **60-99% margin p
 
 **Command**:
 ```
-对比 yoga mat 在 Amazon US 和 Walmart US 的价格、卖家数量、头部品牌
+Compare yoga mat prices, seller count, and top brands between Amazon US and Walmart US
 ```
 
 **Verified findings**: Premium Yoga Block Set — $34.99 Walmart vs $24.99 Amazon (**40% premium on Walmart**). Only 3 Walmart sellers vs 12 on Amazon — **low competition entry point**.
 
 **Loop setup**:
 ```
-/loop 7d 扫描 Walmart vs Amazon 价差，新品差距>20%告警
+/loop 7d Scan Walmart vs Amazon price gaps — alert if new product gap exceeds 20%
 ```
 
 ---
@@ -102,12 +102,12 @@ Shopee retail RM13.90 (≈¥21) vs 1688 wholesale ¥0.12-5 → **60-99% margin p
 
 **Command**:
 ```
-追踪 Shopee MY 44411123270 的日销量和价格，暴跌50%或价格变化立刻通知我
+Track Shopee MY 44411123270 daily sales & price for the last 6 months — alert if sales drop >50% or price changes
 ```
 
 **Loop**:
 ```
-/loop 1d 追踪 Shopee MY 44411123270 日销量和价格，销量暴跌>50%或价格变动告警
+/loop 1d Track Shopee MY 44411123270 daily sales & price — alert on >50% sales drop or any price change
 ```
 
 **Verified output**: 208 days of daily sales data. Peak: 3,525/day. Latest: 3,477/day. Price: RM13.90 (stable). Coefficient of variation: 2.17 — pulse-style burst pattern, not steady daily sales.
@@ -120,19 +120,19 @@ Shopee retail RM13.90 (≈¥21) vs 1688 wholesale ¥0.12-5 → **60-99% margin p
 
 **Step 1 — Grab hot keywords**:
 ```
-拉一下 Shopee MY 热搜榜 Top 20
+Pull Shopee MY hot keyword ranking Top 20
 ```
 Verified: XIAOMI, blouse women, powerbank, baju perempuan, glad2glow, skintific...
 
 **Step 2 — Save to favorites**:
 ```
-把 "phone case" 加到 Shopee MY 收藏夹 "SP-MY-PhoneCase"
+Add "phone case" to my Shopee MY favorites list "SP-MY-PhoneCase"
 ```
 Tool: `shopee_favorite_keyword(keyword, dict, site)`
 
 **Step 3 — Weekly tracking**:
 ```
-/loop 7d 拉取 Shopee MY 热搜 Top 20，标记新上榜和排名飙升>5位的关键词
+/loop 7d Pull Shopee MY hot keyword Top 20 — flag new entries and rank jumps >5 positions
 ```
 
 ---
@@ -143,11 +143,11 @@ Tool: `shopee_favorite_keyword(keyword, dict, site)`
 
 **Command**:
 ```
-分析 Shopee MY 店铺 82080415 的规模和布局——是单品店还是矩阵店
+Analyze Shopee MY store 82080415 — scale, layout, is it a single-product or matrix store?
 ```
 
 **Verified output**:
-- Store: Ugreen Flagship Store, ⭐4.95, Selangor
+- Store: Ugreen Flagship Store, ★ 4.95, Selangor
 - Top500 products: 253
 - Monthly sales: 87,722 units, RM 3.3M revenue
 - Average per-product: 347 units/month
@@ -155,7 +155,7 @@ Tool: `shopee_favorite_keyword(keyword, dict, site)`
 
 **Compare with competitor**:
 ```
-对比 Shopee MY 82080415 和 1578947481 的规模
+Compare Shopee MY store 82080415 vs 1578947481 — scale difference
 ```
 SnapNest.my: 7 products in Top500, 3,992 monthly sales. **18x difference in scale.**
 
@@ -167,9 +167,9 @@ SnapNest.my: 7 products in Top500, 3,992 monthly sales. **18x difference in scal
 
 **Commands**:
 ```
-Shopee MY 100490 的旗舰店/优选店/普通店销量占比趋势 — 品牌化程度如何
-Shopee MY 100490 的 Listed1Month/3Month/6Month 新品销量占比 — 新品存活窗口
-Shopee MY 100490 的 Top3/Top10 卖家和产品集中度趋势
+Check Shopee MY 100490 Flagship/Preferred/Regular store sales ratio trend — is the category brandifying?
+Check Shopee MY 100490 Listed1Month/3Month/6Month new product sales ratio — survival window?
+Check Shopee MY 100490 Top3/Top10 seller & product concentration trend
 ```
 
 **Verified findings (July 2026)**:
@@ -190,4 +190,3 @@ Shopee MY 100490 的 Top3/Top10 卖家和产品集中度趋势
 | Store health | `/loop 7d` competitor store metrics | Weekly |
 | Cross-platform arbitrage | `/loop 7d` Walmart vs Amazon price gap | Weekly |
 | Seasonality prep | `/loop 30d` peak season forecast update | Monthly |
-

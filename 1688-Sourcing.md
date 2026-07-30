@@ -1,6 +1,6 @@
 # 1688 Factory Sourcing
 
-5 MCP tools for finding Chinese suppliers, comparing prices, and validating quality.
+5 MCP tools for finding Chinese suppliers, comparing prices, and validating quality. 1688 (Alibaba CN) is the primary sourcing platform for cross-border e-commerce sellers.
 
 ## Toolchain
 
@@ -15,15 +15,17 @@
 ## Supplier Quality Filters
 
 ```bash
-supplier_type: 1          # 实力商家 (verified merchant)
-supplier_type: 2          # 超级工厂 (super factory)
-supplier_member_type: 1   # 深度认证 (deep verified)
-rights: "1,2,3"           # 7天无理由 + 运费险 + 48小时发货
-repurchase_rate_min: 0.3  # 复购率 > 30%
-service_score_min: 4.5    # 服务评分 > 4.5
+supplier_type: 1          # Verified Merchant (实力商家)
+supplier_type: 2          # Super Factory (超级工厂)
+supplier_member_type: 1   # Deep Verified (深度认证)
+rights: "1,2,3"           # 7-day returns + shipping insurance + 48hr dispatch
+repurchase_rate_min: 0.3  # Repurchase rate > 30%
+service_score_min: 4.5    # Service rating > 4.5
 cumulative_sale_count_min: 500
 recent_30_day_sale_min: 50
 ```
+
+**Note**: Supplier type codes use Chinese platform terminology. The English translations above are for reference — the API accepts numeric codes (1, 2) regardless of language.
 
 ## Verified
 

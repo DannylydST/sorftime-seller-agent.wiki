@@ -14,22 +14,27 @@ Set up recurring monitoring so your AI agent watches markets while you sleep.
 
 ### Shopee Category Monitoring
 ```
-/loop 1d 拉取 Shopee MY 100490 Top 20，对比昨日，标新进/掉榜/价格变化>10%
+/loop 1d Pull Shopee MY 100490 Top 20 — flag new entries, exits, and >10% price changes vs yesterday
 ```
 
 ### Competitor Price Alert
 ```
-/loop 1d 追踪 Shopee MY 44411123270 日销量和价格，暴跌50%或变价告警
+/loop 1d Track Shopee MY 44411123270 daily sales & price — alert if sales drop >50% or price changes
 ```
 
 ### Weekly Store Health Check
 ```
-/loop 7d 检查 Shopee MY 82080415 Top500 商品数和总销量，变化>15%告警
+/loop 7d Check Shopee MY 82080415 Top500 count & total sales — alert if >15% change vs last week
 ```
 
 ### Cross-Platform Arbitrage Scan
 ```
-/loop 7d 扫描 Walmart vs Amazon 价差，新品差距>20%告警
+/loop 7d Scan Walmart vs Amazon price gaps — alert if new product gap exceeds 20%
+```
+
+### Keyword Trend Watch
+```
+/loop 7d Pull Shopee MY hot keyword Top 20 — flag new entries and rank jumps >5 positions
 ```
 
 ## Where Loops Work

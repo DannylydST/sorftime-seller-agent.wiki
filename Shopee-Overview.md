@@ -7,12 +7,12 @@ Shopee covers 8 sites across Southeast Asia and Latin America. Sorftime provides
 - 8 markets: MY, PH, VN, TH, ID, SG, TW, BR
 - Shop-first platform — store analysis matters more than single-product analysis
 - Cross-border vs local seller dynamics are critical to entry decisions
-- Local-language category names (Bahasa, Thai, Vietnamese)
+- Local-language category names (Bahasa, Thai, Vietnamese) — tools handle language bridging
 
 ## Core Workflow
 
 ### 1. Category Discovery
-Use `shopee_category_search_from_name` to find categories. English works on MY/SG/PH. For TH/VN/ID, use local language or product search fallback.
+Use `shopee_category_search_from_name` to find categories. English works on MY/SG/PH. For TH/VN/ID, use local language or fall back to product search.
 
 ### 2. Market Viability
 `shopee_category_request` returns Top 20 Best Sellers with price, sales, shop type, brand, and ratings.
@@ -29,7 +29,7 @@ Compare local vs cross-border seller density to decide if your business model wo
 - `Top10SellerSalesVolumeRatio` — market concentration
 
 ### 5. Store Intelligence
-`shopee_shop_request` returns shop scale (Top500 product count, total sales, revenue), shop type (旗舰/优选/普通), and product matrix.
+`shopee_shop_request` returns shop scale (Top500 product count, total sales, revenue), shop type (Flagship/Preferred/Regular), and product matrix.
 
 ## Verified Data (2026-07-30)
 
