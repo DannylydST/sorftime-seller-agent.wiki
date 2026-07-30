@@ -190,3 +190,4 @@ Shopee MY 100490 的 Top3/Top10 卖家和产品集中度趋势
 | Store health | `/loop 7d` competitor store metrics | Weekly |
 | Cross-platform arbitrage | `/loop 7d` Walmart vs Amazon price gap | Weekly |
 | Seasonality prep | `/loop 30d` peak season forecast update | Monthly |
+
