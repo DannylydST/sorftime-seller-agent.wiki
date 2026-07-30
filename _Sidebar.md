@@ -1,26 +1,26 @@
 ## 🚀 Start Here
 - [Home](Home)
 - [Getting Started](Getting-Started)
+- [Typical Use Cases](Use-Cases)
 - [Glossary](Glossary)
 
 ## 📊 Platform Guides
 - [Amazon](Amazon-Overview)
 - [Shopee](Shopee-Overview)
+- [1688 Sourcing](1688-Sourcing)
 - [Walmart](https://github.com/DannylydST/sorftime-seller-agent/blob/main/SKILL.md)
 - [TikTok Shop](https://github.com/DannylydST/sorftime-seller-agent/blob/main/SKILL.md)
 - [TEMU](https://github.com/DannylydST/sorftime-seller-agent/blob/main/SKILL.md)
-- [1688 Sourcing](1688-Sourcing)
 
 ## 🌏 Cross-Platform
-- [Platform Selection](Cross-Platform-Overview)
-- [Price Arbitrage](Cross-Platform-Overview)
+- [Overview](Cross-Platform-Overview)
+- [Shopee Cross-Border](Shopee-Cross-Border-Feasibility)
 
 ## 🧠 Methodology
 - [Cards Overview](Methodology-Overview)
 
 ## ⚡ Advanced
 - [Loop Engineering](Loop-Engineering)
-- [Shopee Cross-Border](Shopee-Cross-Border-Feasibility)
 
 ## 🔧 Help
 - [Troubleshooting](Troubleshooting)
