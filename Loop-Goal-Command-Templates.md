@@ -9,7 +9,7 @@ These templates are designed for Claude Code's loop/goal system. Each template i
 - **`/goal`** — Runs until a completion condition is met (e.g., "output a ranked list of 10 candidates"). Stops when done or at turn cap.
 - **`/loop`** — Runs on a recurring schedule (e.g., every 7 days). Continues until canceled.
 
-Replace `<placeholders>` with your actual values before running.
+**How to use**: Templates use `<placeholder>` so you can adapt to your own products and categories. Look for the **Try This** box under high-frequency templates — those are ready-to-run with verified values, no editing needed.
 
 ### ⚠️ Methodology Principle: Full-Rank, Never Pre-Filter
 
@@ -52,6 +52,8 @@ All HPI (Hidden Profit Index) and product discovery commands follow the **Sorfti
       stop after 8 turns
 ```
 
+> **Try This**: `/goal Use sorftime-seller-agent to audit B0CVM8TXHP for risk. Product details + category 4-tier risk filter + brand monopoly level. Output Go / Caution / Skip with reasoning. stop after 8 turns`
+
 ### A4 — Competitor Keyword Reverse-Lookup
 ```
 /goal Use sorftime-seller-agent to reverse-lookup keywords for 3 competitor 
@@ -90,6 +92,8 @@ All HPI (Hidden Profit Index) and product discovery commands follow the **Sorfti
       "<kw1>/<kw2>/<kw3>". Compare with last week's results. Highlight top 3 
       products with the fastest-rising index. Write to this week's candidate pool.
 ```
+
+> **Try This**: `/loop 7d Run Hidden Profit Index TOP20 for yoga mat, resistance bands, and pilates bar on Amazon US. Compare with last week. Flag top 3 fastest-rising products. stop after 10 turns`
 
 ---
 
@@ -187,6 +191,8 @@ All HPI (Hidden Profit Index) and product discovery commands follow the **Sorfti
       output arbitrage opportunity table. stop after 12 turns
 ```
 
+> **Try This**: `/loop 7d Scan cross-platform price gaps for yoga mat on Amazon US vs Walmart US. Flag products where Amazon price exceeds Walmart price by >15%. Output arbitrage opportunity table. stop after 12 turns`
+
 ### C2 — Walmart Category Blue Ocean Scan
 ```
 /goal Use sorftime-seller-agent to run blueocean sourcing for keyword 
@@ -259,6 +265,10 @@ All HPI (Hidden Profit Index) and product discovery commands follow the **Sorfti
       stop after 12 turns
 ```
 
+> **Try This**: `/loop 30d Run full-market Hidden Profit Index scan on Amazon US — no search_name, no filters, ranked by potential_index only. Pull TOP50. Exclude food/supplements/medical. For TOP30: analyze price bands, category clusters, review patterns. Flag what hard thresholds would miss. Compare with last month. stop after 12 turns`
+
+### C9b — Hidden Profit Index Category Cross-Mining (No Pre-Filter)
+
 ### C9b — Hidden Profit Index Category Cross-Mining (No Pre-Filter)
 ```
 /goal Run HPI cross-mining for category <category name> on Amazon US:
@@ -278,6 +288,8 @@ All HPI (Hidden Profit Index) and product discovery commands follow the **Sorfti
      HARD THRESHOLDS — invisible to traditional filtering tools."
   stop after 15 turns
 ```
+
+> **Try This**: `/goal Run HPI cross-mining for kitchen storage on Amazon US. Full-rank by potential_index — no price/sales filters. Exclude hard-blocked categories. For TOP10: pull product_detail, calculate Opportunity Score (potential × sales / reviews). Output investment briefs: opportunity, numbers, risks, next step. stop after 15 turns`
 
 ### C10 — New Product Burst Radar (Full-Rank, No Hard Filters)
 ```
