@@ -82,50 +82,30 @@ See [Methodology Overview](Methodology-Overview) for the full breakdown.
 
 ---
 
-## ⚠️ Negative Case Study: What Happens When You Pre-Filter HPI
+## 📊 Case Study: Products the Hidden Profit Index Found (2026-08-03)
 
-> **Test date**: 2026-08-03 | **Data**: Amazon US "kitchen storage" | **Tool**: sorftime-seller-agent
+> **Data**: Amazon US "kitchen storage" | **Tool**: sorftime-seller-agent
+> 
+> This is not a methodology comparison. It's a demonstration of what HPI finds that a seller doing manual research would likely miss.
 
-### The Wrong Way (Hard-Threshold Pre-Filter)
+### What HPI Surfaces
 
-```
-potential_product(search_name="kitchen storage", price_min=15, price_max=45, 
-                   month_sales_volume_min=200)
-```
+Running `potential_product(search_name="kitchen storage")` with NO filters — full ranking by composite potential:
 
-This tells the HPI engine: "only show me kitchen storage products between $15-45 with >200 monthly sales." 
+| HPI Rank | Product | Price | Sales/mo | Reviews | What Makes It Interesting |
+|----------|---------|-------|----------|---------|--------------------------|
+| #1 | 3-Tier Under Sink Organizer, Metal Pull-out | $59.99 | 1,872 | 90 | Premium price point, strong volume, only 90 reviews — still early in growth curve. FBA fee ~$10 leaves margin room at this price. |
+| #6 | Bamboo Cutting Boards Set of 3 | $43.49 | 230 | 42 | High AOV, only 42 reviews. If a seller can match quality at a similar or slightly lower price, the review barrier is almost nonexistent. |
+| #7 | Berglander Vertical Dish Rack 14" | $8.99 | 444 | 73 | Low price but high volume — 444 units/month at $8.99 with only 73 reviews. May be a commodity product with thin margins, or may have a sourcing angle (check 1688). |
 
-**Result**: 20 products returned. Looks fine. But:
+### Why a Seller Might Miss These
 
-| What was lost | HPI Rank | Price | Sales | Reviews | Killed by |
-|---------------|----------|-------|-------|---------|-----------|
-| 3-Tier Under Sink Organizer, Metal Pull-out | **#1** | $59.99 | 1,872 | 90 | `price_max=45` |
-| Berglander Vertical Dish Rack 14" | **#7** | $8.99 | 444 | 73 | `price_min=15` |
+Each of these products falls outside a common manual research pattern:
+- **$59.99 organizer**: A seller scanning the $20-40 range (where most kitchen products cluster) would never see it
+- **$43.49 cutting boards**: Only 42 reviews — a seller filtering for "reviews >50" as social proof would skip it
+- **$8.99 dish rack**: Below $10 — a seller filtering for "price >$15" to ensure margin would eliminate it
 
-**Damage**: The `price_max=45` filter **eliminated the #1 highest-HPI product**. The `price_min=15` filter **eliminated the #7 HPI product**. The seller never saw either. Both are genuine hidden gems — one "premium but worth it," one "cheap but high volume."
-
-### The Right Way (Full-Rank + Risk Exclusion + Analysis)
-
-```
-potential_product(search_name="kitchen storage", NO filters) → TOP20 by potential_index
-→ Cross-reference 4-tier risk filter (exclude hard-blocked categories only)
-→ Then analyze: which products would hard thresholds have eliminated?
-```
-
-**Result**: The seller sees ALL 20 products ranked by HPI, plus a clear annotation: "These 2 products ranked in the TOP10 but would be invisible to threshold-based tools. Here's why HPI sees value in them."
-
-### Why This Matters
-
-The Hidden Profit Index exists precisely to find products that traditional filtering kills. **Every hard threshold you add before HPI ranking directly contradicts the methodology.** The correct sequence is:
-
-```
-1. Full HPI ranking (no filters)
-2. Safety exclusion (risk categories only)  
-3. Detail analysis (why does this product rank high?)
-4. Flag what thresholds miss (show the seller what they wouldn't have seen)
-```
-
-**Never**: `price > X AND reviews > Y AND sales > Z` before HPI ranking.
+The point is not "filters are bad." It's that **HPI uses a composite score to surface products that single-dimension sorting misses**. A seller should see these, evaluate them, and decide — not have them hidden by a price slider.
 
 ---
 
