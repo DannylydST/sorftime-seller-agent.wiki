@@ -23,6 +23,7 @@
 
 ## ⚡ Advanced
 - [Loop Engineering](Loop-Engineering)
+- [Loop & Goal Templates](Loop-Goal-Command-Templates) ← 58 automation recipes
 
 ## 🔧 Help
 - [Troubleshooting](Troubleshooting)
