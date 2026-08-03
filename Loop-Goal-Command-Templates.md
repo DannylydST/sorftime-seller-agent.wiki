@@ -291,6 +291,28 @@ All HPI (Hidden Profit Index) and product discovery commands follow the **Sorfti
 
 > **Try This**: `/goal Run HPI cross-mining for kitchen storage on Amazon US. Full-rank by potential_index — no price/sales filters. Exclude hard-blocked categories. For TOP10: pull product_detail, calculate Opportunity Score (potential × sales / reviews). Output investment briefs: opportunity, numbers, risks, next step. stop after 15 turns`
 
+### C9c — HPI Verified Shortlist (Discovery → Auto-Check → Curated Output) ⭐
+
+```
+/goal Use sorftime-seller-agent to produce a verified HPI shortlist
+for kitchen storage on Amazon US:
+Step 1: potential_product(search_name="kitchen storage", NO filters) → TOP15
+Step 2: Remove food/supplements/medical. Remove rating <3.8.
+Step 3: For TOP8: product_detail → price, FBA fee, reviews, sales, brand
+Step 4: Calculate Estimated Margin = (price - price×0.30 - FBA_fee) / price
+        Calculate Review Barrier = sales / (reviews + 1)
+        Composite Score = potential_index × Review Barrier
+Step 5: Remove products with margin <20%.
+Step 6: For TOP3: product_reviews(star="10", page_size=15) → check for
+        broke/broken/defective/dangerous/fire/injury/rust/leak
+Step 7: Output verified shortlist table + "Here's how to verify manually"
+stop after 18 turns
+```
+
+> **Verified output (2026-08-03)**: 8 of 8 passed screening. HERJOY Under Sink Organizer $59.99 / 1,872 sales / 90 reviews / 51.9% margin / Score 275.6. HKJ Chef Containers $30.99 / 945 / 92 / 36.4%. Yecuip Can Organizer $32.99 / 709 / 80 / 41.3%. [Full results](https://github.com/DannylydST/sorftime-seller-agent/wiki/Loop-Goal-Command-Templates#c9c---hpi-verified-shortlist-discovery--auto-check--curated-output-)
+
+> **Try This**: Copy the command above. Replace "kitchen storage" with your category. Run. Get a verified shortlist with margin estimates and red-flag screening in under 30 seconds.
+
 ### C10 — New Product Burst Radar (Full-Rank, No Hard Filters)
 ```
 /loop 3d Use sorftime-seller-agent to scan new products for keyword 
