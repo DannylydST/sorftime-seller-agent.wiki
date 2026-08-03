@@ -11,6 +11,18 @@ These templates are designed for Claude Code's loop/goal system. Each template i
 
 Replace `<placeholders>` with your actual values before running.
 
+### ⚠️ Methodology Principle: Full-Rank, Never Pre-Filter
+
+All HPI (Hidden Profit Index) and product discovery commands follow the **Sorftime methodology**:
+
+1. **Pull full ranking first** — never apply hard thresholds (price/sales/reviews) as input filters
+2. **Exclude only safety risks** — the 4-tier risk filter removes genuinely dangerous categories (food, supplements, medical), NOT low-price or low-review products
+3. **Analyze, then flag** — after ranking, show the seller what traditional thresholds would have missed
+
+> **Why**: A product at $8.99 with HPI 13.22 and 444 monthly sales is a genuine hidden gem. A `price<$15` filter kills it. The tool's job is to **rank and reveal** — the seller decides.
+
+**Example of what NOT to do**: `potential_product with price $15-45 and monthly_sales >200` — this hard-threshold pre-filter eliminates both the #1 HPI product ($59.99) and the #7 HPI product ($8.99) in the same query. See [Exclusive Methodology](Exclusive-Methodology) for the full rationale.
+
 ---
 
 ## Group A — Beginner Sellers (Low Budget, Amazon Only)
@@ -234,32 +246,49 @@ Replace `<placeholders>` with your actual values before running.
 
 ### C9 — Hidden Profit Index Monthly Full-Market Scan
 ```
-/loop 30d Use sorftime-seller-agent to pull Hidden Profit Index TOP50 
-      (no keyword filter — full market scan). Compare with previous month. 
-      Output newly entered products with pattern analysis: price band / 
-      category / review threshold / common traits. 
+/loop 30d Use sorftime-seller-agent to run potential_product on Amazon US
+      with NO search_name and NO filters — full-market scan, ranked by 
+      potential_index only. Pull TOP50.
+      Cross-reference against 4-tier risk filter: flag any products in 
+      hard-blocked categories (food/supplements/medical/etc.) as EXCLUDED.
+      For remaining TOP30: analyze price distribution, category clusters, 
+      review count patterns, seller geography.
+      Then answer: "Which of these TOP20 would common hard thresholds 
+      (reviews<100, price<$15, rating<4.2) have eliminated?"
+      Compare with previous month: flag new entries and exits.
       stop after 12 turns
 ```
 
-### C9b — Hidden Profit Index Targeted Category Cross-Filter
+### C9b — Hidden Profit Index Category Cross-Mining (No Pre-Filter)
 ```
-/goal Complete Hidden Profit Index cross-mining for category <category name>:
-  1. category_name_search to find target category nodeId
-  2. category_report to pull category TOP100 products
-  3. For each TOP100 ASIN: product_detail (price/reviews/brand/sales/margin)
-  4. potential_product for category keywords → Hidden Profit Index TOP30
-  5. Cross-rank: category_report sales rank × potential_product HPI rank → composite score
-  6. Output TOP10 composite ranking (ASIN/Price/Reviews/Brand/Monthly Sales/HPI/Score)
-  7. Flag "high HPI but low sales" products (hidden gems filtered out by traditional methods)
-  stop after 12 turns
+/goal Run HPI cross-mining for category <category name> on Amazon US:
+  1. potential_product(search_name="<keyword>", NO price/sales/review filters)
+     → get TOP15 by potential_index ONLY
+  2. Cross-reference against 4-tier risk filter:
+     - 🚫 Hard-blocked categories → EXCLUDE
+     - ⚠️ Capital-intensive / trap signals → FLAG but keep
+  3. For remaining products: pull product_detail for each (price, FBA fee,
+     review_count, BSR, subcategory, brand, delivery_type)
+  4. Calculate Composite Treasure Score = potential_index × 
+     monthly_sales_volume / (review_count + 1)
+  5. Output TOP10 ranked by Composite Treasure Score with full detail table
+  6. FOR EVERY TOP10 PRODUCT, answer: "Would this product survive these 
+     common hard thresholds?" — reviews≥100? price≥$15? rating≥4.2? 
+     monthly_sales≥200? If ANY answer is NO, flag: "⚠️ MISSED BY 
+     HARD THRESHOLDS — invisible to traditional filtering tools."
+  stop after 15 turns
 ```
 
-### C10 — New Product Burst Radar
+### C10 — New Product Burst Radar (Full-Rank, No Hard Filters)
 ```
-/loop 3d Use sorftime-seller-agent to scan new product burst signals for 
-      keyword "<keyword>": filter by online_date within 90 days AND monthly 
-      sales >100 AND reviews <50 → calculate burst index → output top 5 
-      with growth trajectory. stop after 10 turns
+/loop 3d Use sorftime-seller-agent to scan new products for keyword 
+      "<keyword>" on Amazon US. Pull ALL products with online_date within 
+      180 days — NO sales or review filters. Calculate burst index for each:
+      (monthly_sales_volume × sales_growth_rate) / (review_count + 1).
+      Rank by burst index descending. Output TOP10 with full detail.
+      Then flag: "Which of these would be missed by a filter of 
+      reviews≥50 AND monthly_sales≥100?" — highlight those as early signals.
+      stop after 10 turns
 ```
 
 ---
