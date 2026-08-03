@@ -82,6 +82,53 @@ See [Methodology Overview](Methodology-Overview) for the full breakdown.
 
 ---
 
+## ⚠️ Negative Case Study: What Happens When You Pre-Filter HPI
+
+> **Test date**: 2026-08-03 | **Data**: Amazon US "kitchen storage" | **Tool**: sorftime-seller-agent
+
+### The Wrong Way (Hard-Threshold Pre-Filter)
+
+```
+potential_product(search_name="kitchen storage", price_min=15, price_max=45, 
+                   month_sales_volume_min=200)
+```
+
+This tells the HPI engine: "only show me kitchen storage products between $15-45 with >200 monthly sales." 
+
+**Result**: 20 products returned. Looks fine. But:
+
+| What was lost | HPI Rank | Price | Sales | Reviews | Killed by |
+|---------------|----------|-------|-------|---------|-----------|
+| 3-Tier Under Sink Organizer, Metal Pull-out | **#1** | $59.99 | 1,872 | 90 | `price_max=45` |
+| Berglander Vertical Dish Rack 14" | **#7** | $8.99 | 444 | 73 | `price_min=15` |
+
+**Damage**: The `price_max=45` filter **eliminated the #1 highest-HPI product**. The `price_min=15` filter **eliminated the #7 HPI product**. The seller never saw either. Both are genuine hidden gems — one "premium but worth it," one "cheap but high volume."
+
+### The Right Way (Full-Rank + Risk Exclusion + Analysis)
+
+```
+potential_product(search_name="kitchen storage", NO filters) → TOP20 by potential_index
+→ Cross-reference 4-tier risk filter (exclude hard-blocked categories only)
+→ Then analyze: which products would hard thresholds have eliminated?
+```
+
+**Result**: The seller sees ALL 20 products ranked by HPI, plus a clear annotation: "These 2 products ranked in the TOP10 but would be invisible to threshold-based tools. Here's why HPI sees value in them."
+
+### Why This Matters
+
+The Hidden Profit Index exists precisely to find products that traditional filtering kills. **Every hard threshold you add before HPI ranking directly contradicts the methodology.** The correct sequence is:
+
+```
+1. Full HPI ranking (no filters)
+2. Safety exclusion (risk categories only)  
+3. Detail analysis (why does this product rank high?)
+4. Flag what thresholds miss (show the seller what they wouldn't have seen)
+```
+
+**Never**: `price > X AND reviews > Y AND sales > Z` before HPI ranking.
+
+---
+
 ## Related Pages
 
 - [Methodology Overview](Methodology-Overview) — All 20 cards with descriptions
