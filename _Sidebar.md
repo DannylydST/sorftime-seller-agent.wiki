@@ -21,9 +21,13 @@
 - [25 Sourcing Strategies](Sourcing-Methodology)
 - [Cards Overview](Methodology-Overview)
 
+## 🔄 Workflows
+- [🆕 Closed-Loop Selection](Closed-Loop-Product-Selection-Workflow) ← Full pipeline
+- [📖 Case Study: Water Bottle](Workflow-Case-Study) ← Real data example
+- [Loop & Goal Templates](Loop-Goal-Command-Templates) ← 58 automation recipes
+
 ## ⚡ Advanced
 - [Loop Engineering](Loop-Engineering)
-- [Loop & Goal Templates](Loop-Goal-Command-Templates) ← 58 automation recipes
 
 ## 🔧 Help
 - [Troubleshooting](Troubleshooting)

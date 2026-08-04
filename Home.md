@@ -7,6 +7,8 @@ AI-powered marketplace intelligence for Amazon, Walmart, TikTok Shop, Shopee, TE
 - [⭐ Exclusive Features](Exclusive-Methodology) — Hidden Profit Index, Low Price Index, and other proprietary algorithms
 - [25 Sourcing Strategies](Sourcing-Methodology) — Complete product sourcing framework across 3 dimensions × 5 philosophies
 - [Typical Use Cases](Use-Cases) — 8 real seller scenarios with verified data
+- [🔄 Closed-Loop Product Selection](Closed-Loop-Product-Selection-Workflow) — 🆕 Full pipeline: discovery → supply chain → 7-member AI review panel → go/no-go deliverable
+- [📖 Case Study: Insulated Water Bottle](Workflow-Case-Study) — Real MCP data, 18/20 sellers adopted
 - [⚡ Loop & Goal Templates](Loop-Goal-Command-Templates) — 58 automation recipes for Claude Code
 
 - [Getting Started](https://github.com/DannylydST/sorftime-seller-agent#quick-start)
