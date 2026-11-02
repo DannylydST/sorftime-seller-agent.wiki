@@ -4,6 +4,7 @@ AI-powered marketplace intelligence for Amazon, Walmart, TikTok Shop, Shopee, TE
 
 ## Quick Links
 
+- [📚 Product Selection Methodology (Multi-Platform)](Product-Selection-Methodology) — Unified seller framework: shelf vs. interest-based e-commerce, resource screen → full-set ranking → 3-scenario ROI → build → monitor & exit; with live Nov 2026 case data
 - [⭐ Exclusive Features](Exclusive-Methodology) — Hidden Profit Index, Low Price Index, and other proprietary algorithms
 - [25 Sourcing Strategies](Sourcing-Methodology) — Complete product sourcing framework across 3 dimensions × 5 philosophies
 - [Typical Use Cases](Use-Cases) — 8 real seller scenarios with verified data
