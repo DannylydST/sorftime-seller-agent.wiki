@@ -14,7 +14,7 @@
 
 ## 🌏 Cross-Platform
 - [Overview](Cross-Platform-Overview)
-- [Shopee Cross-Border](Shopee-Cross-Border-Feasibility)
+- [Shopee Regional Entry](Shopee-Cross-Border-Feasibility)
 
 ## 🧠 Methodology
 - [📚 Selection Methodology (Multi-Platform)](Product-Selection-Methodology)
@@ -32,6 +32,7 @@
 
 ## 🔧 Help
 - [Troubleshooting](Troubleshooting)
+- [AI Index (`llms.txt`)](https://github.com/DannylydST/sorftime-seller-agent/blob/main/llms.txt)
 - [Changelog](https://github.com/DannylydST/sorftime-seller-agent/blob/main/CHANGELOG.md)
 - [Contributing](https://github.com/DannylydST/sorftime-seller-agent/blob/main/CONTRIBUTING.md)
 - [Support](https://github.com/DannylydST/sorftime-seller-agent/blob/main/SUPPORT.md)

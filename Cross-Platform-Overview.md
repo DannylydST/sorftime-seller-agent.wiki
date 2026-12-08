@@ -1,6 +1,6 @@
 # Cross-Platform Intelligence
 
-Sorftime covers 6 platforms. The real power is comparing them side by side.
+Sorftime covers **8 platform endpoints**: Amazon, Walmart, TikTok Shop, Shopee, TEMU, 1688, Mercado Libre (`v5.2.7`), and Social Media (Reddit & Quora), plus unified category market reports (`*_category_report`) across Walmart, Shopee, TEMU, and TikTok Shop (`v5.2.16`). The real power is comparing them side by side.
 
 > 💡 See it in action: [Use Case #4 — Walmart vs Amazon Arbitrage](Use-Cases#4-cross-platform--walmart-vs-amazon-arbitrage)
 
@@ -9,9 +9,10 @@ Sorftime covers 6 platforms. The real power is comparing them side by side.
 | Your Strength | Best First Platform |
 |---------------|-------------------|
 | Manufacturing / low cost | TEMU → validate demand → Amazon for brand premium |
-| Operations / marketing | Amazon → build brand → Walmart for expansion |
+| Operations / marketing | Amazon → build brand → Walmart or Mercado Libre (`site=401`) for expansion |
 | Content / short video | TikTok Shop → viral products → Amazon for search traffic |
-| Cross-border logistics | Shopee — compare local vs cross-border viability first |
+| Regional / overseas fulfillment | Shopee — compare local vs international seller viability first |
+| Demand & pain-point mining | Reddit & Quora social tools + `category_voc` / `product_financial_analysis` |
 
 ## Key Cross-Platform Workflows
 

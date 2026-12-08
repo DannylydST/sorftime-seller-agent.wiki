@@ -5,17 +5,20 @@ Install Sorftime Seller Agent and run your first marketplace query in under 3 mi
 ## Prerequisites
 
 - Python 3.10+
-- A [Sorftime account](https://open-intl.sorftime.com) (free trial included)
-- Any MCP-compatible AI agent (Claude Code, Codex, Cursor, OpenClaw)
+- A [Sorftime account](https://open-intl.sorftime.com) (free **200-credit / 7-day** trial included; **500 credits / 7 days** with a promo code, shared across MCP, CLI, and API)
+- Any MCP-compatible AI agent (Claude Code, Codex, Cursor, **Google Antigravity**, OpenClaw)
 
 ## Installation
 
 ```bash
 git clone https://github.com/DannylydST/sorftime-seller-agent.git
 cd sorftime-seller-agent
-python3 scripts/install.py
+python3 scripts/install.py          # or: python3 scripts/install.py --target antigravity
+python3 scripts/probe_endpoints.py  # live MCP handshake across all 9 endpoints + credit check
 python3 scripts/healthcheck.py
 ```
+
+For **Google Antigravity**, `install.py --target antigravity` safely merges Sorftime into `~/.gemini/config/mcp_config.json` (with automatic `.bak` backup and strict `"url"` field formatting) and prints the equivalent `agy mcp add` command. Note: an MCP Key (`SORFTIME_MCP_KEY`) is for MCP endpoints; CLI users need an **Account-SK**.
 
 ## Your First Query
 

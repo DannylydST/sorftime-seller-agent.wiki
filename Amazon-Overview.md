@@ -1,6 +1,6 @@
 # Amazon — Full Marketplace Intelligence
 
-32 MCP tools covering 14 Amazon sites. The most comprehensive platform in Sorftime.
+**55 MCP tools** covering 14 Amazon sites. The most comprehensive platform in Sorftime (`v5.2.16`).
 
 ## Sites
 US, GB, DE, FR, IT, ES, JP, CA, MX, AU, IN, AE, SA, BR
@@ -10,34 +10,38 @@ US, GB, DE, FR, IT, ES, JP, CA, MX, AU, IN, AE, SA, BR
 ## Core Workflow
 
 ### 1. Category Assessment
-1. `category_name_search` → find node_id
+1. `category_name_search` → find `node_id`
 2. `category_report` → Top 100 data (sales, brands, prices, reviews, Amazon share)
-3. `category_trend` → 12-month trend (volume ↑ + price stable = healthy)
+3. `category_low_price_products` → US Low-Price Market category product listings (20 per page)
+4. `category_trend` → 12-month trend (volume ↑ + price stable = healthy)
 
 ### 2. Product Discovery
 - `product_search` — multi-dimension filtering (price, sales, ratings, date range)
 - `potential_product` — ⭐ [Hidden Profit Index](Exclusive-Methodology), all-category cross-ranking. Sorftime's proprietary recommendation engine — surfaces products with high hidden profit potential that traditional filtering misses
 - `similar_product_feature` — common traits across bestsellers
+- `variation_sales_trend` — historical monthly sales sequence by ASIN/variation
 
-### 3. Competitor Deep-Dive
+### 3. Competitor Deep-Dive & Voice of Customer
 - `product_detail` → full product profile
 - `product_traffic_terms` — which keywords drive traffic, with impression share
 - `competitor_product_keywords` — reverse ASIN keyword lookup
-- `product_trend` — sales, price, rating history
-- `product_reviews` — review content mining (35+ reviews per ASIN)
+- `product_sp_ad_structure` — reverse-lookup competitor Sponsored Products campaigns, ad groups, and keywords
+- `product_trend` — sales, price, rating history (`period`: Monthly/Daily, `query_start`/`query_end`)
+- `product_reviews` — review content mining (`page` required, 100 reviews/page)
+- `category_voc` + `category_voc_basedata` — structured VOC analysis across top subcategories
 
 ### 4. Keyword Strategy
 - `keyword_detail` / `keyword_extends` / `keyword_search_results` — search volume, competition, related terms
-- `keyword_list` — hot keyword rankings
+- `keyword_list` — hot keyword rankings (supports optional `keyword_category` filters)
 - Build a 4-category keyword pool: core words, long-tail, competitor, seasonal
 
-### 5. Profit Calculation
-FBA fee estimation, break-even analysis, return rate sensitivity.
+### 5. Financial & Profit Analysis
+- `product_financial_analysis` — full unit economics & 24-month cashflow model (BOM, upfront investment, freight, platform fees, ad spend, return rate, break-even, ROI).
 
 ## Parameter Traps
 
 | Tool Group | Marketplace Param |
 |------------|------------------|
-| Product, Category tools | `amz_site` |
+| Product, Category & `category_voc*` tools | `amz_site` |
 | Keyword tools | `keyword_support_site` |
-| `product_customers_say` | `site` ⚠️ (exception) |
+| `product_customers_say`, `product_financial_analysis` | `site` ⚠️ (behavior-required) |

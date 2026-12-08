@@ -10,11 +10,21 @@ Run `python3 scripts/install.py` or set the env variable manually.
 2. Try a different site, node_id, or ASIN
 3. Some tools have limited data coverage (e.g., `category_report_from_history`, `category_keywords`)
 
-### Segfault / crash on Windows
-Fixed in July 30 update. `--one-shot` path no longer imports `mcp` package. Update to latest main branch.
+### Windows / Antigravity terminal exit `0xC0000142` or stale schema
+- Update to latest `main` / `channel` branch (`--one-shot` path does not import `mcp` directly).
+- If `python` or Sorftime subprocesses exit silently with `0xC0000142` in the Windows Google Antigravity terminal, set `"enableTerminalSandbox": false` in `~/.gemini/config/config.json`.
+- Note: Use your **MCP Key** (`SORFTIME_MCP_KEY`) for MCP servers; the npm `sorftime-cli` expects an **Account-SK** instead.
 
-### "Schema is X days old"
-Run `python3 tests/auto_sync.py` to pull latest tool schemas from server.
+### "Schema is X days old" / live endpoint verification
+Run `python3 scripts/probe_endpoints.py` and `python3 scripts/audit_static_schemas.py` (or `python3 scripts/sync_manager.py full`) to verify and sync live tool schemas against the MCP server.
+
+### Behavior-required site parameters
+Even when a parameter is marked optional in JSON schema, the following endpoints reject calls unless the site code is provided:
+- `category_products`, `category_voc_basedata` → `amz_site`
+- `keyword_list`, `keyword_list_from_history`, `category_keywords` → `keyword_support_site`
+- `shopee_category_report` → `shopee_site` (VN/ID/SG/TH/MY/TW/PH/BR)
+- `temu_product_search`, `product_financial_analysis` → `site`
+- `product_reviews` → `page` (100 reviews per page)
 
 ### Trend tools return weird array format
 Shopee trend tools + Walmart trend/variation tools return `[date, val, date, val...]` flat arrays. Parse with: `pairs = list(zip(data[::2], data[1::2]))`

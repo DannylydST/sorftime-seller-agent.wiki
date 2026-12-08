@@ -1,37 +1,43 @@
 # Sorftime Seller Agent Wiki
 
-AI-powered marketplace intelligence for Amazon, Walmart, TikTok Shop, Shopee, TEMU, and 1688 sellers. 80+ verified MCP tools. Open source (MIT).
+AI-powered marketplace intelligence for Amazon, Walmart, TikTok Shop, Shopee, TEMU, 1688, Mercado Libre, and Reddit/Quora. **132 verified MCP tools** across **8 platform endpoints** (plus compatibility root endpoint). Open source (MIT).
 
 ## Quick Links
 
 - [📚 Product Selection Methodology (Multi-Platform)](Product-Selection-Methodology) — Unified seller framework: shelf vs. interest-based e-commerce, resource screen → full-set ranking → 3-scenario ROI → build → monitor & exit; with live Nov 2026 case data
 - [⭐ Exclusive Features](Exclusive-Methodology) — Hidden Profit Index, Low Price Index, and other proprietary algorithms
 - [25 Sourcing Strategies](Sourcing-Methodology) — Complete product sourcing framework across 3 dimensions × 5 philosophies
-- [Typical Use Cases](Use-Cases) — 8 real seller scenarios with verified data
-- [🔄 Closed-Loop Product Selection](Closed-Loop-Product-Selection-Workflow) — 🆕 Full pipeline: discovery → supply chain → 7-member AI review panel → go/no-go deliverable
+- [Typical Use Cases](Use-Cases) — Real seller scenarios with verified data
+- [🔄 Closed-Loop Product Selection](Closed-Loop-Product-Selection-Workflow) — Full pipeline: discovery → supply chain → 7-member AI review panel → go/no-go deliverable
 - [📖 Case Study: Insulated Water Bottle](Workflow-Case-Study) — Real MCP data, 18/20 sellers adopted
 - [⚡ Loop & Goal Templates](Loop-Goal-Command-Templates) — 58 automation recipes for Claude Code
 
-- [Getting Started](https://github.com/DannylydST/sorftime-seller-agent#quick-start)
+- [Getting Started](Getting-Started)
 - [Full Skill Reference](https://github.com/DannylydST/sorftime-seller-agent/blob/main/SKILL.md)
+- [AI Crawler Index (`llms.txt`)](https://github.com/DannylydST/sorftime-seller-agent/blob/main/llms.txt)
 - [Changelog](https://github.com/DannylydST/sorftime-seller-agent/blob/main/CHANGELOG.md)
 - [Contributing](https://github.com/DannylydST/sorftime-seller-agent/blob/main/CONTRIBUTING.md)
 - [Support](https://github.com/DannylydST/sorftime-seller-agent/blob/main/SUPPORT.md)
 
-## Supported Platforms
+## Supported Platforms (`v5.2.16`)
 
-| Platform | Tools | Sites |
-|----------|-------|-------|
-| Amazon | 32 | 14 (US, GB, DE, FR, IT, ES, JP, CA, MX, AU, IN, AE, SA, BR) |
-| Shopee | 15 | 8 (MY, PH, VN, TH, ID, SG, TW, BR) |
-| Walmart | 14 | US |
-| TikTok Shop | 9 | 8 (US, GB, ID, JP, MY, PH, TH, VN) |
-| TEMU | 8 | US, EU |
-| 1688 | 5 | CN |
+> Compatibility root endpoint (`https://mcp.sorftime.com`) exposes **132 tools**. Dedicated per-platform endpoints (`https://mcp.sorftime.com/<platform>`):
 
-## Verified Capabilities (2026-07-30)
+| Platform Endpoint | Tools | Sites / Scope |
+|-------------------|-------|---------------|
+| Amazon | 55 | 14 (US, GB, DE, FR, IT, ES, JP, CA, MX, AU, IN, AE, SA, BR) |
+| Walmart | 21 | US (incl. `walmart_category_report`) |
+| TikTok Shop | 20 | 8 (US, GB, ID, JP, MY, PH, TH, VN; incl. `tiktok_category_report`) |
+| Shopee | 19 | 8 (MY, PH, VN, TH, ID, SG, TW, BR; incl. `shopee_category_report`) |
+| TEMU | 11 | US, EU (incl. `temu_category_report`) |
+| 1688 | 7 | CN factory sourcing |
+| Social (Reddit & Quora) | 7 | Public discussions, comments & Q&A mining |
+| Mercado Libre | 2 | BR (`site=401`) |
 
-- **Amazon FBA** — Product research, competitor reverse-ASIN, keyword analysis, traffic terms, review mining, profit calculator
-- **Shopee** — Cross-border feasibility (local vs cross-border comparison), cohort analysis (new product survival rate), category trends (70+ metrics)
-- **1688** — Factory sourcing with multi-dimension supplier filtering, SKU breakdown, reverse image search
-- **Cross-platform** — Price arbitrage (Walmart vs Amazon), platform selection, 1688→retail margin analysis
+## Verified Capabilities (`2026-12-08 · v5.2.16`)
+
+- **4-Platform Category Market Reports (`*_category_report`)** — Category statistical overviews across Walmart (Top 100), Shopee (Top 500), TEMU (Top 320), and TikTok Shop (Top 300): sales scale, brand concentration, price bands, and review distribution.
+- **Direct VOC & Financial Analysis Skills** — `category_voc` + `category_voc_basedata` for structured Voice-of-Customer extraction, paired with `product_financial_analysis` (BOM, freight, fees, ads, break-even, payback, 24-month cashflow).
+- **Amazon FBA & Low-Price Market** — `potential_product` (Hidden Profit Index), `category_low_price_products` (US Low-Price Market), `variation_sales_trend`, `product_sp_ad_structure`, `product_traffic_terms`, `competitor_product_keywords`, `product_reviews`, and `product_trend` (Monthly/Daily + time-window params).
+- **Multi-Agent Support & Unified Credit Billing** — Native onboarding for Claude Code, Codex, Cursor, OpenClaw, and **Google Antigravity** (`install.py --target antigravity`); unified credit trial (`200 credits / 7 days`, `500` with promo code; `1 Request = 5 credits`).
+- **1688 & Multi-Marketplace Arbitrage** — Factory sourcing with supplier verification, SKU breakdown, reverse image search, Walmart vs. Amazon price gap analysis, and Reddit/Quora demand mining.
