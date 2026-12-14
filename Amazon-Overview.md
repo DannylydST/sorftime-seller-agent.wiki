@@ -1,6 +1,6 @@
 # Amazon — Full Marketplace Intelligence
 
-**55 MCP tools** covering 14 Amazon sites. The most comprehensive platform in Sorftime (`v5.2.16`).
+**56 MCP tools** covering 14 Amazon sites. The most comprehensive platform in Sorftime (`v5.2.18`).
 
 ## Sites
 US, GB, DE, FR, IT, ES, JP, CA, MX, AU, IN, AE, SA, BR
@@ -27,7 +27,7 @@ US, GB, DE, FR, IT, ES, JP, CA, MX, AU, IN, AE, SA, BR
 - `competitor_product_keywords` — reverse ASIN keyword lookup
 - `product_sp_ad_structure` — reverse-lookup competitor Sponsored Products campaigns, ad groups, and keywords
 - `product_trend` — sales, price, rating history (`period`: Monthly/Daily, `query_start`/`query_end`)
-- `product_reviews` — review content mining (`page` required, 100 reviews/page)
+- `product_reviews` — review content mining (`page` required, up to 100 reviews/page; supports optional `star` filter `1–5` / `10`=1–3 stars negative / `11`=4–5 stars positive and `query_startdt` `yyyy-MM-dd`)
 - `category_voc` + `category_voc_basedata` — structured VOC analysis across top subcategories
 
 ### 4. Keyword Strategy
@@ -37,6 +37,9 @@ US, GB, DE, FR, IT, ES, JP, CA, MX, AU, IN, AE, SA, BR
 
 ### 5. Financial & Profit Analysis
 - `product_financial_analysis` — full unit economics & 24-month cashflow model (BOM, upfront investment, freight, platform fees, ad spend, return rate, break-even, ROI).
+
+### 6. 11-Site Global Launch Planning (`v5.2.18`)
+- `multisite_launch_global` — takes `product_name` and `product_definition`, returning a multi-site launch framework across 8 Amazon marketplaces (`US / GB / DE / FR / JP / CA / SA / BR`), 3 Shopee markets (`MY / ID / TH`), and 1688 factory verification.
 
 ## Parameter Traps
 
