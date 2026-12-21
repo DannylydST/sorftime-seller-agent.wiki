@@ -5,7 +5,7 @@ Install Sorftime Seller Agent and run your first marketplace query in under 3 mi
 ## Prerequisites
 
 - Python 3.10+
-- A [Sorftime account](https://open-intl.sorftime.com) (free **200-credit / 7-day** trial included; **500 credits / 7 days** with a promo code, shared across MCP, CLI, and API)
+- A [Sorftime account](https://open-intl.sorftime.com/?tag=REFOTllWSVA~) (**500-credit / 7-day** free trial via Stripe or PayPal, shared across MCP, CLI, and API; existing users enter code **`DANNYVIP`** on Purchase Points for `+20%` monthly on `$29.9/mo` or `+10%` on 1-year packs `$29.9+`, excluding `$9.9` first-order special)
 - Any MCP-compatible AI agent (Claude Code, Codex, Cursor, **Google Antigravity**, OpenClaw)
 
 ## Installation
@@ -28,7 +28,7 @@ Pick your platform and ask your AI agent:
 
 **Shopee**: "Find phone case categories on Shopee Malaysia"
 
-**Cross-platform**: "Compare yoga mat prices between Amazon US and Walmart US"
+**Multi-marketplace**: "Compare yoga mat prices between Amazon US and Walmart US"
 
 ## What's Next
 

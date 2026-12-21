@@ -1,6 +1,6 @@
 # Amazon — Full Marketplace Intelligence
 
-**56 MCP tools** covering 14 Amazon sites. The most comprehensive platform in Sorftime (`v5.2.18`).
+**67 MCP tools** covering 14 Amazon sites. The most comprehensive platform in Sorftime (`v5.2.20`).
 
 ## Sites
 US, GB, DE, FR, IT, ES, JP, CA, MX, AU, IN, AE, SA, BR
@@ -40,6 +40,10 @@ US, GB, DE, FR, IT, ES, JP, CA, MX, AU, IN, AE, SA, BR
 
 ### 6. 11-Site Global Launch Planning (`v5.2.18`)
 - `multisite_launch_global` — takes `product_name` and `product_definition`, returning a multi-site launch framework across 8 Amazon marketplaces (`US / GB / DE / FR / JP / CA / SA / BR`), 3 Shopee markets (`MY / ID / TH`), and 1688 factory verification.
+
+### 7. Consumer & Unmet Demand + Related Exposure (`v5.2.20`)
+- **US-only demand family (`10` tools)**: `consumer_demand_market_search`, `consumer_demand_search`, `consumer_demand_product_request`, `unmet_demand_request`, `unmet_demand_search_from_name`, `unmet_demand_trend`, `unmet_demand_keywords`, `unmet_demand_review_insights`, `unmet_demand_return_reasons`, and `unmet_demand_top_products`.
+- **Category, exposure & keyword search**: `category_search_from_top_node`, `search_categories_broadly`, `related_product_exposure`, and `keyword_search_from_name`.
 
 ## Parameter Traps
 
